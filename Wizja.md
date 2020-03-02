@@ -1,5 +1,3 @@
-# Wizja
-
 Nasza aplikacja miałaby na celu wspomagać użytkownika w codziennym planowaniu zadań i obowiązków.
 Zakładamy dwa główne typy pozycji w kalendarzu - nieruchome i ruchome. Nieruchome to np. umówione spotkania lub zajęcia na uczelni, które mają określony termin i czas trwania, który zwykle nie ulega zmianie. Ruchome to np. zadania do wykonania, które mają określony deadline,  jednak termin ich wykonania nie jest dokładnie określony.
 
